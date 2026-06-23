@@ -1,0 +1,200 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.main-content {
+    background-color: rgb(240, 240, 240);
+    margin: auto;
+    margin-top: 30px;
+    width: 80%;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.item {
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+}
+
+.item-name {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 0;
+    box-sizing: border-box;
+}
+
+.item img {
+    width: 150px;
+    height: 200px;
+    object-fit: contain;
+    margin: 15px 0;
+}
+
+.add-btn {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    width: 70%;
+    text-align: center;
+    padding: 8px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.add-btn:hover {
+    background-color: rgb(88, 88, 88);
+}
+
+.cart-ico {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.cart-ico:hover {
+    color: #ff9900;
+}
+
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    color: #333;
+    font-weight: bold;
+}
+
+td img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+
+.mbtn {
+    text-decoration: none;
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 26px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-sizing: border-box;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+
+.btn-minus, .btn-plus {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-minus:hover, .btn-plus:hover {
+    background-color: #cccccc;
+}
+
+
+.btn-remove {
+    background-color: #ff4d4d;
+    color: white;
+    font-size: 1rem;
+    line-height: 28px;
+}
+
+.btn-remove:hover {
+    background-color: #cc0000;
+}
+
+
+.summary {
+    margin-top: 25px;
+    width: 90%;
+    text-align: right;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.summary p {
+    margin: 0;
+}
+
+
+form {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+form label {
+    width: 100%;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.infoMsg {
+    width: 100%;
+    color: green;
+    font-size: 1.3rem;
+    text-align: center;
+}

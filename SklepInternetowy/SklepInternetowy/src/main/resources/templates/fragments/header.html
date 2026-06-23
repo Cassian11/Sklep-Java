@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="/css/style.css">
+    <title>Title</title>
+</head>
+<body>
+<header th:fragment="ShopHeader">
+    <span class="title">MyShop</span>
+    <a th:href="@{/order/cart}" class="cart-ico">
+        <div>
+            <span>Koszyk</span>
+            <span>(</span>
+            <span th:text="${@cart.counter}">0</span>
+            <span>)</span>
+            <span th:text="${@cart.sum}">0</span>
+            <span>zł</span>
+        </div>
+    </a>
+</header>
+</body>
+</html>
